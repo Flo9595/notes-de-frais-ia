@@ -1,0 +1,15 @@
+# Secrets et identifiants : ne jamais les pousser
+.env
+*.env
+credentials*.json
+client_secret*.json
+# n8n local
+n8n/data/
+.n8n/
+# Python / Node
+__pycache__/
+.venv/
+node_modules/
+# Système
+.DS_Store
+Thumbs.db
